@@ -1,3 +1,4 @@
+https://dagshub.com/Woland013/house-prices-project
 -- House Prices - Advanced Regression Techniques -- 
 
 მოცემული პროექტის ფარგლებში ვიმუშავე kaggle-ის House Prices - Advanced Regression Techniques-ზე. პროექტის მთავარი მიზანია არსებული საცხოვრებელი სახლების მონაცემების გამოყენებით ახალი საცხოვრებელი სახლების ფასების პროგნოზირება.
